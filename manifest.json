@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "sri.nightlight",
+  "name": "Night Light",
+  "version": "1.0.0",
+  "author": "sri",
+  "description": "Always-on night light with a temperature panel in the bar",
+  "kinds": [
+    "bar-widget"
+  ],
+  "entryPoints": {
+    "barWidget": "Panel.qml"
+  },
+  "barWidget": {
+    "displayName": "Night Light",
+    "description": "Always-on hyprsunset control: temperature slider, presets and an on/off switch. No schedule.",
+    "category": "System",
+    "allowMultiple": false
+  }
+}
