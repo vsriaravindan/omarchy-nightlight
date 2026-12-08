@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "id": "sri.nightlight",
   "name": "Night Light",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "author": "sri",
   "description": "Always-on night light with a temperature panel in the bar",
   "kinds": [
